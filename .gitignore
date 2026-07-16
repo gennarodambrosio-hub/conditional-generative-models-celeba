@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dataset — CelebA is not redistributed (see README)
+data/
+*.zip
+*.tar.gz
+
+# Model checkpoints (hundreds of MB — retrain or fetch separately)
+*.pt
+*.pth
+*.ckpt
+
+# Training outputs
+outputs/
+outputs_diffusion/
+outputs_cvae/
+generated/
